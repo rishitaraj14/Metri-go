@@ -2,6 +2,8 @@
 
 MetriGo is a full-stack MERN transit intelligence platform for calculating multi-modal commute fares, planning routes on Google Maps / OpenStreetMap road graphs, factoring in live weather and time-of-day surcharges, and storing user journeys, saved corridors, and copilot history in MongoDB Atlas.
 
+**Live app:** [https://metri-goo.onrender.com/](https://metri-goo.onrender.com/)
+
 ## Languages
 - JavaScript
 - CSS
