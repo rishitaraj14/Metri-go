@@ -2,6 +2,11 @@
 
 MetriGo is a full-stack MERN transit intelligence platform for calculating multi-modal commute fares, planning routes on Google Maps / OpenStreetMap road graphs, factoring in live weather and time-of-day surcharges, and storing user journeys, saved corridors, and copilot history in MongoDB Atlas.
 
+## Languages
+- JavaScript
+- CSS
+- HTML
+
 ## Features
 - **Direct Workspace Access (No Login/Signup Gate):** Opens straight into the Transit Analytics Dashboard (`/`) with automatic browser-scoped workspace persistence in MongoDB Atlas (`workspaces` collection via `x-workspace-id`).
 - **Original MetriGo Dark Glass UI + 3D Drive View:** Translucent dark glassmorphism workspace over `city_night_wallpaper.jpg`, Three.js 3D vehicle simulation (`ThreeCanvas`), Leaflet dark street map, and Negotiation Coach with confetti.
